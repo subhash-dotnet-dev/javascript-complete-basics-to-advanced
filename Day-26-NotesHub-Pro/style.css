@@ -1,0 +1,145 @@
+* {
+  margin: 0;
+
+  padding: 0;
+
+  box-sizing: border-box;
+
+  font-family: Poppins, sans-serif;
+}
+
+body {
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  min-height: 100vh;
+
+  background: #050505;
+
+  background-image: radial-gradient(circle, #ffd70022, transparent);
+}
+
+.container {
+  width: 100%;
+
+  display: flex;
+
+  justify-content: center;
+
+  padding: 40px;
+}
+
+.card {
+  width: 900px;
+
+  padding: 40px;
+
+  border-radius: 25px;
+
+  background: rgba(255, 255, 255, 0.05);
+
+  backdrop-filter: blur(18px);
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+
+  box-shadow: 0 0 35px rgba(255, 215, 0, 0.18);
+}
+
+.badge {
+  display: inline-block;
+
+  padding: 10px 22px;
+
+  background: #ffd700;
+
+  color: #111;
+
+  font-weight: 700;
+
+  border-radius: 30px;
+
+  margin-bottom: 20px;
+}
+
+h1 {
+  color: #ffd700;
+
+  margin-bottom: 10px;
+}
+
+p {
+  color: #ddd;
+
+  margin-bottom: 25px;
+}
+
+.toolbar {
+  display: flex;
+
+  gap: 15px;
+
+  margin-bottom: 20px;
+}
+
+input {
+  flex: 1;
+
+  padding: 15px;
+
+  border: none;
+
+  border-radius: 12px;
+
+  background: #111;
+
+  color: #fff;
+
+  font-size: 15px;
+
+  outline: none;
+
+  margin-bottom: 15px;
+}
+
+button {
+  padding: 15px 25px;
+
+  border: none;
+
+  border-radius: 12px;
+
+  background: #ffd700;
+
+  color: #111;
+
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+.note {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  background: #111;
+
+  padding: 18px;
+
+  margin-top: 15px;
+
+  border-radius: 12px;
+
+  color: white;
+}
+
+.note button {
+  padding: 8px 12px;
+
+  margin-left: 10px;
+}

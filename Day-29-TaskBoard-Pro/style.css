@@ -1,0 +1,129 @@
+* {
+  margin: 0;
+
+  padding: 0;
+
+  box-sizing: border-box;
+
+  font-family: Poppins, sans-serif;
+}
+
+body {
+  background: #050505;
+
+  background-image: radial-gradient(circle, #ffd70022, transparent);
+
+  padding: 40px;
+
+  color: white;
+}
+
+.badge {
+  display: inline-block;
+
+  padding: 10px 20px;
+
+  background: #ffd700;
+
+  color: #111;
+
+  border-radius: 30px;
+
+  font-weight: 700;
+
+  margin-bottom: 20px;
+}
+
+h1 {
+  color: #ffd700;
+
+  margin-bottom: 10px;
+}
+
+p {
+  margin-bottom: 25px;
+
+  color: #ddd;
+}
+
+.add-task {
+  display: flex;
+
+  gap: 15px;
+
+  margin-bottom: 35px;
+}
+
+input {
+  flex: 1;
+
+  padding: 15px;
+
+  border: none;
+
+  border-radius: 12px;
+
+  background: #111;
+
+  color: white;
+
+  outline: none;
+}
+
+button {
+  padding: 15px 25px;
+
+  border: none;
+
+  border-radius: 12px;
+
+  background: #ffd700;
+
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+.board {
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 25px;
+}
+
+.column {
+  background: rgba(255, 255, 255, 0.05);
+
+  backdrop-filter: blur(15px);
+
+  padding: 20px;
+
+  border-radius: 20px;
+
+  min-height: 500px;
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.column h2 {
+  text-align: center;
+
+  margin-bottom: 20px;
+
+  color: #ffd700;
+}
+
+.task {
+  padding: 15px;
+
+  margin-bottom: 15px;
+
+  background: #111;
+
+  border-radius: 12px;
+
+  cursor: grab;
+
+  border-left: 4px solid #ffd700;
+}

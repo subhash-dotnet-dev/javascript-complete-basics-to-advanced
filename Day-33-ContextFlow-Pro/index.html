@@ -1,0 +1,84 @@
+<!doctype html>
+
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Day 33 | ContextFlow Pro</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="background-glow"></div>
+
+    <div class="container">
+      <header class="header">
+        <div class="day-badge">🚀 DAY 33</div>
+
+        <h1>ContextFlow Pro</h1>
+
+        <p>
+          Understand how JavaScript changes execution context using this,
+          call(), apply(), and bind().
+        </p>
+      </header>
+
+      <div class="dashboard">
+        <div class="panel">
+          <h2>🎯 Select Demonstration</h2>
+
+          <div class="demo-list">
+            <div class="demo active">this Keyword</div>
+
+            <div class="demo">call()</div>
+
+            <div class="demo">apply()</div>
+
+            <div class="demo">bind()</div>
+          </div>
+
+          <button id="runBtn">▶ Run Demo</button>
+        </div>
+
+        <div class="panel">
+          <h2>📦 Current Context</h2>
+
+          <div id="contextBox" class="context-box">
+            <div class="context-card">Waiting...</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="dashboard">
+        <div class="panel">
+          <h2>🖥 Console Output</h2>
+
+          <div id="consoleBox" class="console-box">Ready...</div>
+        </div>
+
+        <div class="panel">
+          <h2>📖 Explanation</h2>
+
+          <div id="infoBox" class="info-box">
+            Click "Run Demo" to visualize how JavaScript changes function
+            context.
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

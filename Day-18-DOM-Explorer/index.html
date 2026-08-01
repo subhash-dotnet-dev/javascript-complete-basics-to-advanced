@@ -1,0 +1,59 @@
+<!doctype html>
+
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Day 18 | Interactive DOM Explorer</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="background"></div>
+
+    <div class="container">
+      <div class="card">
+        <div class="badge">🚀 DAY 18</div>
+
+        <h1 id="heading">Interactive DOM Explorer</h1>
+
+        <p id="description">
+          Learn how JavaScript communicates with HTML using powerful DOM
+          Selectors.
+        </p>
+
+        <div class="chips">
+          <span>getElementById()</span>
+
+          <span>querySelector()</span>
+
+          <span>querySelectorAll()</span>
+        </div>
+
+        <div class="status">
+          <div>Status</div>
+
+          <div id="statusText">🟢 Ready</div>
+        </div>
+
+        <button id="btn">Explore DOM</button>
+
+        <div class="result" id="result">Waiting for interaction...</div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

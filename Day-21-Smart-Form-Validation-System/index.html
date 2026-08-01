@@ -1,0 +1,66 @@
+<!doctype html>
+
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Day 21 | Smart Form Validation System</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <div class="card">
+        <div class="badge">🚀 DAY 21</div>
+
+        <h1>Smart Form Validation</h1>
+
+        <p>Professional JavaScript Form Validation Demo</p>
+
+        <form id="form">
+          <div class="input-box">
+            <label>Full Name</label>
+
+            <input type="text" id="name" placeholder="Enter your name" />
+
+            <small></small>
+          </div>
+
+          <div class="input-box">
+            <label>Email Address</label>
+
+            <input type="email" id="email" placeholder="Enter your email" />
+
+            <small></small>
+          </div>
+
+          <div class="input-box">
+            <label>Password</label>
+
+            <input type="password" id="password" placeholder="Enter password" />
+
+            <small></small>
+          </div>
+
+          <button type="submit">Create Account</button>
+        </form>
+
+        <div id="status">Waiting for validation...</div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

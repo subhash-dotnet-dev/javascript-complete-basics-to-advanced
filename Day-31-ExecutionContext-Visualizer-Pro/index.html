@@ -1,0 +1,82 @@
+<!doctype html>
+
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Day 31 | Execution Context Visualizer Pro</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="background-glow"></div>
+
+    <div class="container">
+      <header class="header">
+        <div class="day-badge">🚀 DAY 31</div>
+
+        <h1>Execution Context Visualizer Pro</h1>
+
+        <p>Understand how JavaScript executes code internally.</p>
+      </header>
+
+      <div class="dashboard">
+        <div class="panel">
+          <h2>⚡ Execution Flow</h2>
+
+          <div class="flow-box">
+            <div class="flow-step active">Global Execution Context</div>
+
+            <div class="arrow">↓</div>
+
+            <div class="flow-step">Memory Creation Phase</div>
+
+            <div class="arrow">↓</div>
+
+            <div class="flow-step">Code Execution Phase</div>
+          </div>
+
+          <button id="startBtn">▶ Start Visualization</button>
+        </div>
+
+        <div class="panel">
+          <h2>📚 Call Stack</h2>
+
+          <div id="stack" class="stack">
+            <div class="stack-item">Global()</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="dashboard bottom">
+        <div class="panel">
+          <h2>🧠 Memory Allocation</h2>
+
+          <div id="memoryBox" class="memory-box">
+            <p>Variables will appear here...</p>
+          </div>
+        </div>
+
+        <div class="panel">
+          <h2>🖥 Console Output</h2>
+
+          <div id="consoleBox" class="console-box">Ready...</div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

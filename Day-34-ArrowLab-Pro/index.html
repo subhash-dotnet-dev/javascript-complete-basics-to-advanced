@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Day 34 | ArrowLab Pro</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- Background Glow -->
+    <div class="background-glow"></div>
+
+    <!-- Main Container -->
+    <div class="container">
+      <!-- Header -->
+      <header class="header">
+        <div class="day-badge">🚀 DAY 34</div>
+
+        <h1>ArrowLab Pro</h1>
+
+        <p>
+          Learn Modern JavaScript ES6 Features through an interactive
+          visualizer.
+        </p>
+      </header>
+
+      <!-- Main Dashboard -->
+      <section class="dashboard">
+        <!-- Left Panel -->
+        <div class="panel">
+          <h2>📚 ES6 Topics</h2>
+
+          <div class="topic-list">
+            <div class="topic active" id="topic1">Arrow Functions</div>
+
+            <div class="topic" id="topic2">Default Parameters</div>
+
+            <div class="topic" id="topic3">Rest Parameters</div>
+          </div>
+
+          <button id="runBtn">▶ Run Demonstration</button>
+        </div>
+
+        <!-- Right Panel -->
+        <div class="panel">
+          <h2>💻 Live Code Preview</h2>
+
+          <pre id="codeBox" class="code-box">
+Click "Run Demonstration"
+to start the ES6 Visualizer...
+                </pre
+          >
+        </div>
+      </section>
+
+      <!-- Bottom Dashboard -->
+      <section class="dashboard">
+        <!-- Console -->
+        <div class="panel">
+          <h2>🖥 Console Output</h2>
+
+          <div id="consoleBox" class="console-box">Ready...</div>
+        </div>
+
+        <!-- Explanation -->
+        <div class="panel">
+          <h2>📖 Explanation</h2>
+
+          <div id="infoBox" class="info-box">
+            <h3>Welcome 👋</h3>
+
+            <p>
+              This project demonstrates how Arrow Functions, Default Parameters
+              and Rest Parameters work in JavaScript.
+            </p>
+
+            <p>Click the button to begin the interactive visualization.</p>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+  </body>
+</html>

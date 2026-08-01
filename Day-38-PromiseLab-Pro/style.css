@@ -1,0 +1,322 @@
+/* ==========================================
+   Day 38 - PromiseLab Pro
+========================================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary: #ffd54a;
+  --secondary: #f4b400;
+
+  --success: #00e676;
+  --danger: #ff5252;
+  --pending: #ffa726;
+
+  --bg: #090909;
+
+  --card: rgba(255, 255, 255, 0.06);
+  --border: rgba(255, 255, 255, 0.08);
+
+  --text: #ffffff;
+  --muted: #cfcfcf;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* Background */
+
+.background-glow {
+  position: fixed;
+
+  width: 850px;
+  height: 850px;
+
+  left: -220px;
+  top: -240px;
+
+  background: radial-gradient(
+    circle,
+    rgba(255, 213, 74, 0.28),
+    transparent 70%
+  );
+
+  z-index: -1;
+}
+
+/* Container */
+
+.container {
+  width: 92%;
+  max-width: 1450px;
+
+  margin: auto;
+  padding: 40px 0;
+}
+
+/* Header */
+
+.header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.day-badge {
+  display: inline-block;
+
+  padding: 12px 30px;
+
+  border-radius: 40px;
+
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+
+  color: #111;
+
+  font-weight: 700;
+
+  margin-bottom: 20px;
+
+  letter-spacing: 1px;
+}
+
+.header h1 {
+  font-size: 48px;
+  color: var(--primary);
+}
+
+.header p {
+  margin-top: 15px;
+
+  color: var(--muted);
+
+  max-width: 720px;
+
+  margin-inline: auto;
+
+  line-height: 1.8;
+}
+
+/* Dashboard */
+
+.dashboard {
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  gap: 30px;
+
+  margin-bottom: 30px;
+}
+
+/* Card */
+
+.panel {
+  background: var(--card);
+
+  border: 1px solid var(--border);
+
+  backdrop-filter: blur(22px);
+
+  border-radius: 22px;
+
+  padding: 30px;
+
+  transition: 0.35s;
+}
+
+.panel:hover {
+  transform: translateY(-8px);
+
+  box-shadow: 0 20px 40px rgba(255, 213, 74, 0.15);
+}
+
+.panel h2 {
+  color: var(--primary);
+
+  margin-bottom: 22px;
+}
+
+/* Features */
+
+.feature-list {
+  display: flex;
+  flex-direction: column;
+
+  gap: 15px;
+
+  margin-bottom: 25px;
+}
+
+.feature {
+  background: #121212;
+
+  border: 1px solid rgba(255, 213, 74, 0.15);
+
+  border-radius: 14px;
+
+  padding: 16px;
+
+  font-weight: 600;
+
+  transition: 0.3s;
+}
+
+.feature:hover {
+  transform: translateX(8px);
+}
+
+.feature.active {
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+
+  color: #111;
+}
+
+/* Button */
+
+button {
+  width: 100%;
+
+  padding: 18px;
+
+  border: none;
+
+  border-radius: 14px;
+
+  cursor: pointer;
+
+  font-size: 18px;
+
+  font-weight: 700;
+
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.02);
+}
+
+button:disabled {
+  opacity: 0.7;
+
+  cursor: not-allowed;
+}
+
+/* Code */
+
+.code-box {
+  background: #101010;
+
+  color: #7cfc8d;
+
+  min-height: 360px;
+
+  border-radius: 14px;
+
+  padding: 20px;
+
+  overflow-x: auto;
+
+  font-family: Consolas, monospace;
+
+  line-height: 1.8;
+}
+
+/* Console */
+
+.console-box {
+  background: #000;
+
+  color: #00ff99;
+
+  min-height: 260px;
+
+  border-radius: 14px;
+
+  padding: 20px;
+
+  white-space: pre-line;
+
+  font-family: Consolas, monospace;
+
+  line-height: 1.8;
+}
+
+/* Explanation */
+
+.info-box {
+  background: #111;
+
+  min-height: 260px;
+
+  border-radius: 14px;
+
+  padding: 20px;
+
+  line-height: 1.8;
+}
+
+.info-box h3 {
+  color: var(--primary);
+
+  margin-bottom: 12px;
+}
+
+/* Promise Status */
+
+.status {
+  display: inline-block;
+
+  padding: 8px 18px;
+
+  border-radius: 30px;
+
+  font-weight: 700;
+
+  margin-top: 15px;
+}
+
+.pending {
+  background: rgba(255, 167, 38, 0.15);
+
+  color: var(--pending);
+}
+
+.success {
+  background: rgba(0, 230, 118, 0.15);
+
+  color: var(--success);
+}
+
+.error {
+  background: rgba(255, 82, 82, 0.15);
+
+  color: var(--danger);
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+  .dashboard {
+    grid-template-columns: 1fr;
+  }
+
+  .header h1 {
+    font-size: 36px;
+  }
+
+  .panel {
+    padding: 24px;
+  }
+}

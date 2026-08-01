@@ -1,0 +1,318 @@
+/* ==========================================
+   Day 34 - ArrowLab Pro
+   Premium UI Design
+========================================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary: #ffd54a;
+  --secondary: #f4b400;
+  --dark: #090909;
+  --card: rgba(255, 255, 255, 0.06);
+  --border: rgba(255, 255, 255, 0.1);
+  --text: #ffffff;
+  --text2: #d4d4d4;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+
+  background: var(--dark);
+
+  color: var(--text);
+
+  min-height: 100vh;
+
+  overflow-x: hidden;
+}
+
+/* Background */
+
+.background-glow {
+  position: fixed;
+
+  width: 700px;
+
+  height: 700px;
+
+  right: -180px;
+
+  top: -200px;
+
+  background: radial-gradient(
+    circle,
+    rgba(255, 213, 74, 0.18),
+    transparent 70%
+  );
+
+  pointer-events: none;
+}
+
+/* Container */
+
+.container {
+  width: 92%;
+
+  max-width: 1450px;
+
+  margin: auto;
+
+  padding: 40px 0;
+}
+
+/* Header */
+
+.header {
+  text-align: center;
+
+  margin-bottom: 45px;
+}
+
+.day-badge {
+  display: inline-block;
+
+  padding: 12px 30px;
+
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+
+  color: #111;
+
+  font-weight: 700;
+
+  border-radius: 40px;
+
+  margin-bottom: 18px;
+
+  letter-spacing: 1px;
+}
+
+.header h1 {
+  font-size: 48px;
+
+  color: var(--primary);
+
+  margin-bottom: 10px;
+}
+
+.header p {
+  color: var(--text2);
+
+  font-size: 18px;
+}
+
+/* Dashboard */
+
+.dashboard {
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  gap: 30px;
+
+  margin-bottom: 30px;
+}
+
+/* Card */
+
+.panel {
+  background: var(--card);
+
+  border: 1px solid var(--border);
+
+  border-radius: 24px;
+
+  backdrop-filter: blur(18px);
+
+  padding: 30px;
+
+  transition: 0.35s;
+
+  box-shadow:
+    0 10px 35px rgba(0, 0, 0, 0.35),
+    0 0 35px rgba(255, 213, 74, 0.05);
+}
+
+.panel:hover {
+  transform: translateY(-8px);
+
+  box-shadow: 0 0 50px rgba(255, 213, 74, 0.15);
+}
+
+.panel h2 {
+  color: var(--primary);
+
+  margin-bottom: 22px;
+}
+
+/* Topic List */
+
+.topic-list {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 15px;
+
+  margin-bottom: 25px;
+}
+
+.topic {
+  padding: 18px;
+
+  border-radius: 14px;
+
+  background: #131313;
+
+  border: 1px solid rgba(255, 213, 74, 0.18);
+
+  transition: 0.3s;
+
+  cursor: pointer;
+
+  font-weight: 600;
+}
+
+.topic:hover {
+  transform: translateX(8px);
+
+  border-color: var(--primary);
+}
+
+.topic.active {
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+
+  color: #111;
+}
+
+/* Button */
+
+button {
+  width: 100%;
+
+  padding: 18px;
+
+  border: none;
+
+  border-radius: 14px;
+
+  cursor: pointer;
+
+  font-size: 18px;
+
+  font-weight: 700;
+
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+
+  color: #111;
+
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.02);
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+/* Code Preview */
+
+.code-box {
+  background: #0f0f0f;
+
+  color: #6dff8f;
+
+  padding: 25px;
+
+  border-radius: 16px;
+
+  min-height: 350px;
+
+  overflow: auto;
+
+  font-family: Consolas, monospace;
+
+  font-size: 15px;
+
+  line-height: 1.8;
+}
+
+/* Console */
+
+.console-box {
+  background: #000;
+
+  color: #00ff99;
+
+  padding: 25px;
+
+  border-radius: 16px;
+
+  min-height: 260px;
+
+  white-space: pre-line;
+
+  font-family: Consolas, monospace;
+
+  line-height: 1.7;
+}
+
+/* Explanation */
+
+.info-box {
+  background: #101010;
+
+  padding: 25px;
+
+  border-radius: 16px;
+
+  min-height: 260px;
+}
+
+.info-box h3 {
+  color: var(--primary);
+
+  margin-bottom: 15px;
+}
+
+.info-box p {
+  color: var(--text2);
+
+  line-height: 1.9;
+
+  margin-bottom: 15px;
+}
+
+/* Scrollbar */
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--primary);
+
+  border-radius: 10px;
+}
+
+/* Responsive */
+
+@media (max-width: 950px) {
+  .dashboard {
+    grid-template-columns: 1fr;
+  }
+
+  .header h1 {
+    font-size: 34px;
+  }
+
+  .container {
+    width: 95%;
+  }
+}

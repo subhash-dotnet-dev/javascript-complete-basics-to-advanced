@@ -1,0 +1,207 @@
+* {
+  margin: 0;
+
+  padding: 0;
+
+  box-sizing: border-box;
+
+  font-family: Poppins, sans-serif;
+}
+
+body {
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  min-height: 100vh;
+
+  background: #050505;
+
+  overflow: hidden;
+}
+
+.background {
+  position: absolute;
+
+  width: 700px;
+
+  height: 700px;
+
+  background: #ffd700;
+
+  filter: blur(250px);
+
+  opacity: 0.08;
+}
+
+.container {
+  width: 100%;
+
+  display: flex;
+
+  justify-content: center;
+
+  padding: 40px;
+
+  z-index: 2;
+}
+
+.card {
+  width: 760px;
+
+  background: rgba(255, 255, 255, 0.05);
+
+  backdrop-filter: blur(18px);
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+
+  border-radius: 25px;
+
+  padding: 45px;
+
+  box-shadow: 0 0 40px rgba(255, 215, 0, 0.15);
+
+  transition: 0.4s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+}
+
+.badge {
+  display: inline-block;
+
+  padding: 10px 24px;
+
+  background: #ffd700;
+
+  color: #111;
+
+  font-weight: 700;
+
+  border-radius: 50px;
+
+  margin-bottom: 25px;
+}
+
+h1 {
+  color: #ffd700;
+
+  font-size: 40px;
+
+  margin-bottom: 15px;
+}
+
+p {
+  color: #dddddd;
+
+  line-height: 1.8;
+}
+
+.chips {
+  display: flex;
+
+  gap: 12px;
+
+  flex-wrap: wrap;
+
+  margin: 35px 0;
+}
+
+.chips span {
+  padding: 10px 18px;
+
+  border-radius: 30px;
+
+  background: rgba(255, 215, 0, 0.08);
+
+  border: 1px solid rgba(255, 215, 0, 0.35);
+
+  color: #ffd700;
+
+  transition: 0.3s;
+}
+
+.chips span:hover {
+  background: #ffd700;
+
+  color: #111;
+}
+
+.status {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  padding: 18px;
+
+  background: #111;
+
+  border-radius: 14px;
+
+  margin-bottom: 30px;
+
+  color: white;
+}
+
+button {
+  width: 100%;
+
+  padding: 18px;
+
+  border: none;
+
+  border-radius: 14px;
+
+  background: linear-gradient(90deg, #ffd700, #ffc107);
+
+  font-size: 18px;
+
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.02);
+
+  box-shadow: 0 0 25px rgba(255, 215, 0, 0.4);
+}
+
+.result {
+  margin-top: 30px;
+
+  background: #111;
+
+  padding: 25px;
+
+  border-radius: 15px;
+
+  color: white;
+
+  line-height: 2;
+
+  display: none;
+
+  animation: fade 0.5s ease;
+}
+
+@keyframes fade {
+  from {
+    opacity: 0;
+
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+
+    transform: translateY(0);
+  }
+}
